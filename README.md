@@ -1,4 +1,4 @@
-### 👩‍💻 Vibe Coder
+### 👩‍💻 Full Stack dev
 
 Skills:
 - Front end development
@@ -14,5 +14,3 @@ Languages:
 - Polish - Almost Native Speaker
 - Russian - Native Speaker
 - Ukrainian - Native Speaker
-
-Based in Wrocław, Poland.
