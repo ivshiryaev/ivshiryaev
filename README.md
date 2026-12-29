@@ -1,4 +1,4 @@
-## Hi, I'm Ivan 👋
+## Software Engineer | Shopify & React / Next.js | QA Automation
 
 Software engineer from Wrocław, Poland. I build e-commerce storefronts with Shopify and React / Next.js, and I write the tests that keep them working
 
